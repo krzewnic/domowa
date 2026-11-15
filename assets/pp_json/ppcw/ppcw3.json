@@ -39,6 +39,16 @@
       ]
     },
     {
+      "title": "Materiały dodatkowe",
+      "type": "ul",
+      "contents": [
+        {
+          "text": "Złożoność obliczeniowa - jak rozpoznawać",
+          "url": "https://docs.google.com/presentation/d/1wWrJXKrk7bZNDKvU2FA1AMuLuvFBQuHLMQKQdbYg9SQ/edit?usp=sharing"
+        }
+      ]
+    },
+    {
       "title": "Zadanie domowe",
       "type": "ol",
       "contents": [
