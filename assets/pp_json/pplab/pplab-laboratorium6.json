@@ -12,6 +12,7 @@
       "title": "Przebieg laboratorium",
       "type": "ol",
       "contents": [ 
+        "Kolokwium cząstkowe K2",
         {
           "text": "L6",
           "icon": "ti-receipt",
@@ -24,15 +25,11 @@
       "title": "Przydatne materiały",
       "contents": [
         {
-          "text": "Podręcznik Wikimedia rozdział 14",
-          "description": "Czytanie i pisanie do plików",
+          "text": "Podręcznik Wikimedia rozdział 17",
+          "description": "Wskaźniki",
           "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
         },
         {
-          "text": "Podręcznik Wikimedia rozdział 11.5",
-          "description": "Argumenty wywołania programu",
-          "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
-        },{
           "text": "Testowanie programów",
           "url":"https://docs.google.com/presentation/d/1kX0GY5RWeDfgLv72VTW-Ahtx1kWGCqc8S-nHQ061gys/edit?usp=sharing"
         }

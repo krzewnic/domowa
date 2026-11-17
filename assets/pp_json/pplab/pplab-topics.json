@@ -35,7 +35,7 @@
         {
             "title": "Laboratorium 6 – Obsługa plików, strumienie danych, argumenty wywołania programu",
             "json": "./assets/pp_json/pplab/pplab-laboratorium6.json",
-            "hidden": true
+            "hidden": false
         }
     ]
 }
