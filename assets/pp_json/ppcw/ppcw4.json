@@ -1,5 +1,5 @@
 {
-  "sectionTitle": " Ćwiczenia 4",
+  "sectionTitle": "Ćwiczenia 4",
   "paragraphs": [
     {
       "type": "description",
@@ -12,6 +12,7 @@
       "title": "Przebieg laboratorium",
       "type": "ol",
       "contents": [
+        "K1",
         {
           "text": "Omówienie zadań bieżących",
           "icon": "ti-book"

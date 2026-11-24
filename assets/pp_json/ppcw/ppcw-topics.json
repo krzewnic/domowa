@@ -24,6 +24,11 @@
             "title": "Ćwiczenia 4 - Analiza poprawności konstrukcji, wyliczanie wyrażeń ze wskaźnikami i tablicami, ręczna symulacja, opracowywanie funkcji programu",
             "json": "./assets/pp_json/ppcw/ppcw4.json",
             "hidden": false
+        },
+        {
+            "title": "Ćwiczenia 5 - Sortowanie",
+            "json": "./assets/pp_json/ppcw/ppcw5.json",
+            "hidden": false
         }
     ]
 

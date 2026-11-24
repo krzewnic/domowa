@@ -36,6 +36,11 @@
             "title": "Laboratorium 6 – Obsługa plików, strumienie danych, argumenty wywołania programu",
             "json": "./assets/pp_json/pplab/pplab-laboratorium6.json",
             "hidden": false
+        },
+        {
+            "title": "Laboratorium 7 – Wskaźniki, arytmetyka wskaźników",
+            "json": "./assets/pp_json/pplab/pplab-laboratorium7.json",
+            "hidden": false
         }
     ]
 }

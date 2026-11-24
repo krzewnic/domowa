@@ -1,0 +1,45 @@
+{
+  "sectionTitle": "Laboratorium 7",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Wskaźniki, arytmetyka wskaźników"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [ 
+        {
+          "text": "L7",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1Td--7ji7sD03LIIHIgIaFIpU7PYR-1hYMgxdtNQKP1U/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "title": "Przydatne materiały",
+      "contents": [
+        {
+          "text": "Podręcznik Wikimedia rozdział 17",
+          "description": "Wskaźniki",
+          "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "L7",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1Td--7ji7sD03LIIHIgIaFIpU7PYR-1hYMgxdtNQKP1U/edit?tab=t.bnfxtwser5wi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "sectionTitle": "Ćwiczenia 5",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Sortowanie"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "Omówienie zadań bieżących",
+          "icon": "ti-book"
+        }
+      ]
+    },
+    {
+      "title": "Wykłady",
+      "type": "description",
+      "contents": [
+        {
+          "text": "Wykład 9",
+          "icon": "ti-book",
+          "description": "Listy i stosy",
+          "comment": "Tworzenie, dodawanie i usuwanie elementów, listy z głową, lista z wartownikiem, lista dwukierunkowa, lista kołowa, stosy",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/wyklad09_folie.pdf"
+        },
+        {
+          "text": "Wykład 10",
+          "icon": "ti-book",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/wyklad10_folie.pdf",
+          "comment": "złożoność logarytmiczna, liniowa, wielomianowa, wykładnicza, inne, problem stopu",
+          "description": "Złożoność obliczeniowa"
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": " Listy i stosy",
+          "description": "Zadanie należy wykonać z użyciem kompilatora w domu (tam gdzie są dwie funkcje należy wybrać sobie bardziej dogodną). Na zajęcia proszę przynieść notatki z rozpisanymi krokami głównych operacji (dodawanie, usuwanie, push, pop, empty) oraz sytuacjami brzegowymi.",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/PProg_cw_06.pdf"
+        }
+      ]
+    }
+  ]
+}
