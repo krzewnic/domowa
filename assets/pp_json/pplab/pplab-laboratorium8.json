@@ -27,6 +27,10 @@
           "text": "Podręcznik Wikimedia rozdział 19",
           "description": "Typy złożone - typ wyliczeniowy, struktura, alokowanie pamięci dla struktury i jej składowych",
           "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
+        },
+        {
+          "text": "Alokowanie pamięci dla tablic w C",
+          "url": "https://docs.google.com/presentation/d/1FkylN2Cxza9l88-8DrX-rr7fFS24qbqmkCT1mwF9qKw/edit?usp=sharing"
         }
       ]
     },
