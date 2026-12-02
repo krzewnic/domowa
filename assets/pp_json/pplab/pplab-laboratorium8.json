@@ -1,0 +1,45 @@
+{
+  "sectionTitle": "Laboratorium 8",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Wskaźniki, dynamiczne alokowanie pamięci"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [ 
+        {
+          "text": "L8 - Code review - c.d.",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1Z5-f3nl_UGFNDlfgwu55X_dwl0O6rKqz5iZFjZ_iHus/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "title": "Przydatne materiały",
+      "contents": [
+        {
+          "text": "Podręcznik Wikimedia rozdział 19",
+          "description": "Typy złożone - typ wyliczeniowy, struktura, alokowanie pamięci dla struktury i jej składowych",
+          "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "L8 - Fabryka i złomowisko pamięci",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1Z5-f3nl_UGFNDlfgwu55X_dwl0O6rKqz5iZFjZ_iHus/edit?tab=t.9gkgn6cafmns"
+        }
+      ]
+    }
+  ]
+}

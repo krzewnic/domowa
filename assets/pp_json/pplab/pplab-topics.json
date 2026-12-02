@@ -41,6 +41,11 @@
             "title": "Laboratorium 7 – Wskaźniki, arytmetyka wskaźników",
             "json": "./assets/pp_json/pplab/pplab-laboratorium7.json",
             "hidden": false
+        },
+        {
+            "title": "Laboratorium 8 – Wskaźniki, dynamiczne alokowanie pamięci",
+            "json": "./assets/pp_json/pplab/pplab-laboratorium8.json",
+            "hidden": false
         }
     ]
 }
