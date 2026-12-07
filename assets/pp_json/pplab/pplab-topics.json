@@ -46,6 +46,11 @@
             "title": "Laboratorium 8 – Wskaźniki, dynamiczne alokowanie pamięci",
             "json": "./assets/pp_json/pplab/pplab-laboratorium8.json",
             "hidden": false
+        },
+        {
+            "title": "Laboratorium 9 – Struktury, wskaźniki na struktury, dynamiczne alokowanie struktur",
+            "json": "./assets/pp_json/pplab/pplab-laboratorium9.json",
+            "hidden": false
         }
     ]
 }

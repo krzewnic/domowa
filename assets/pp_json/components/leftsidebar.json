@@ -18,7 +18,7 @@
         },
         {
             "title": "PP - laboratorium",
-            "href": "pplab.html?topic=8",
+            "href": "pplab.html?topic=9",
             "submenu": {
                 "menu": [
                     {
@@ -38,7 +38,7 @@
         },
         {
             "title": "PP - ćwiczenia",
-            "href": "ppcw.html?topic=4",
+            "href": "ppcw.html?topic=5",
             "submenu": {
                 "menu": [
                     {

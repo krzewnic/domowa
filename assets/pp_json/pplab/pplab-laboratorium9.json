@@ -1,0 +1,45 @@
+{
+  "sectionTitle": "Laboratorium 9",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Struktury, wskaźniki na struktury, dynamiczne alokowanie struktur"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [ 
+        {
+          "text": "L9 - Stadnina",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1dy0Kq_NlMgRnS0pHDM_FMxAUA_ICD3nQATOoj282tIs/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "title": "Przydatne materiały",
+      "contents": [
+        {
+          "text": "Podręcznik Wikimedia rozdział 19",
+          "description": "Typy złożone - typ wyliczeniowy, struktura, alokowanie pamięci dla struktury i jej składowych",
+          "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "L9 - implementacja stosu",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1dy0Kq_NlMgRnS0pHDM_FMxAUA_ICD3nQATOoj282tIs/edit?tab=t.9qwoexcm1xh1"
+        }
+      ]
+    }
+  ]
+}

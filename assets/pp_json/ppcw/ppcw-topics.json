@@ -29,6 +29,11 @@
             "title": "Ćwiczenia 5 - Sortowanie",
             "json": "./assets/pp_json/ppcw/ppcw5.json",
             "hidden": false
+        },
+        {
+            "title": "Ćwiczenia 6 - Listy i stosy",
+            "json": "./assets/pp_json/ppcw/ppcw6.json",
+            "hidden": false
         }
     ]
 

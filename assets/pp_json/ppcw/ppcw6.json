@@ -1,0 +1,53 @@
+{
+  "sectionTitle": "Ćwiczenia 5",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Listy i stosy"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "Omówienie zadań bieżących",
+          "icon": "ti-book"
+        }
+      ]
+    },
+    {
+      "title": "Wykłady",
+      "type": "description",
+      "contents": [
+        {
+          "text": "Wykład 11",
+          "icon": "ti-book",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/wyklad11_folie.pdf",
+          "comment": "porównywanie napisów, biblioteka string, operacje na napisach, konwersje, częste błędy, drzewa binarne - podstawowe pojęcia",
+          "description": "Przetwarzanie napisów, drzewa binarne"
+        },
+        {
+          "text": "Wykład 12",
+          "icon": "ti-book",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/wyklad12_folie.pdf",
+          "description": "Języki programowania",
+          "comment": "generacje języków programowania, kod maszynowy, asembler, drzewo genealogiczne języków wysokiego poziomu, języki: imperatywne, deklaratywne, symboliczne, obiektowe; środowiska programistyczne, języki idealnie nieproceduralne, generatory aplikacji, inteligentne systemy wiedzy."
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "Drzewa binarne",
+          "description": "Zadanie należy wykonać z użyciem kompilatora w domu. Na zajęcia proszę przynieść notatki z rozpisanymi krokami głównych operacji.",
+          "url": "https://kcir.pwr.edu.pl/~mucha/PProg/PProg_cw_07.pdf"
+        }
+      ]
+    }
+  ]
+}
