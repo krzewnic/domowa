@@ -1,0 +1,44 @@
+{
+  "sectionTitle": "Laboratorium 10",
+  "paragraphs": [
+    {
+      "type": "description",
+      "title": "Temat",
+      "contents": [
+        "Listy, stosy, podział programu na moduły, styl programowania, dobre praktyki"
+      ]
+    },
+    {
+      "title": "Przebieg laboratorium",
+      "type": "ol",
+      "contents": [ 
+        {
+          "text": "L10 - stos dystansów Pana Robercika",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1m8fY_6u3tXXdC2XMeck7LmWUvFmSxhCCwDGsI2rLdAE/edit?tab=t.0"
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "title": "Przydatne materiały",
+      "contents": [
+        {
+          "text": "Podręcznik Wikimedia",
+          "url": "https://upload.wikimedia.org/wikibooks/pl/6/6a/C.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Zadanie domowe",
+      "type": "ol",
+      "contents": [
+        {
+          "text": "L10 - Maszyna Gildii Inżynierów",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/1m8fY_6u3tXXdC2XMeck7LmWUvFmSxhCCwDGsI2rLdAE/edit?tab=t.pyjdrw91lcb3"
+        }
+      ]
+    }
+  ]
+}
