@@ -61,7 +61,7 @@
         {
             "title": "Materiały dodatkowe",
             "json": "./assets/pp_json/pplab/dodatkowe.json",
-            "hidden": true
+            "hidden": false
         }
     ]
 }
