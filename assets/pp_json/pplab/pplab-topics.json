@@ -57,6 +57,11 @@
             "title": "Laboratorium 10 – Listy, stosy, podział programu na moduły, styl programowania, dobre praktyki",
             "json": "./assets/pp_json/pplab/pplab-laboratorium10.json",
             "hidden": false
+        } ,
+        {
+            "title": "Materiały dodatkowe",
+            "json": "./assets/pp_json/pplab/dodatkowe.json",
+            "hidden": true
         }
     ]
 }
