@@ -1,0 +1,16 @@
+{
+  "sectionTitle": "Materiały dodatkowe",
+  "paragraphs": [
+    {
+      "type": "ul",
+      "title": "Przydatne materiały",
+      "contents": [
+      {
+          "text": "Obsługa systemu kontroli wersji GIT",
+          "icon": "ti-receipt",
+          "url": "https://docs.google.com/document/d/19BFw-nyKZ7oJoW1VhCHyBgY05_fAvwWYqCNn46vvqjw/edit?usp=sharing"
+        }
+      ]
+    }
+  ]
+}
